@@ -1,0 +1,19 @@
+.Dockerfile
+docker-compose*.yml
+docker-compose*.yaml
+
+# Build files
+.dockerignore
+.docker/
+*.docker
+
+# Container runtime files
+container_logs/
+docker.sock
+
+# IDE and OS files
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
